@@ -1,0 +1,28 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest          # Linux x86-64: the platform of the ladder
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v5
+      # software rendering for the films the tests make (no screen, no graphics card)
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libegl1 libgl1-mesa-dri libgles2
+      - run: uv venv .venv --python 3.12
+      - run: uv pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: uv pip install -e ".[model,train,dev]"
+      - run: .venv/bin/ruff check .
+      # 50 fixed fights against the stored ones: must print "matches the ladder's physics" on this platform
+      - run: .venv/bin/cockpit game check
+      - run: .venv/bin/pytest -q

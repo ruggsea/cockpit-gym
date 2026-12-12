@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cockpit</title>
+<link rel="preload" href="fonts/big-shoulders-display-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="ui.css">
+<script type="importmap">
+{"imports":{"three":"./vendor/three/three.module.min.js",
+            "three/addons/":"./vendor/three/addons/"}}
+</script>
+</head>
+<body>
+<main id="stage">
+  <header id="strip">
+    <h1>Cockpit</h1>
+    <dl class="stats">
+      <div><dt>Mode</dt><dd id="s-mode">-</dd></div>
+      <div><dt>Rules</dt><dd id="s-preset">-</dd></div>
+      <div><dt>Turn</dt><dd id="s-turn">-</dd></div>
+      <div class="opt"><dt>Frames left</dt><dd id="s-left">-</dd></div>
+      <div class="opt"><dt>Bout</dt><dd id="s-id">-</dd></div>
+    </dl>
+    <nav class="links" aria-label="Replays">
+      <button id="b-branch" class="quiet" title="Start a new bout from the turn on screen">Play on from here</button>
+      <button id="b-save" class="quiet">Save replay</button>
+      <button id="b-load" class="quiet">Load replay</button>
+      <input type="file" id="f-load" accept=".json" hidden>
+      <a href="/lab.html" class="opt">Joint lab</a>
+    </nav>
+  </header>
+
+  <div id="hud">
+    <div class="side l" id="side0">
+      <div class="badge" id="badge0"></div>
+      <div class="meter">
+        <div class="bar" id="bar0"><i class="trail"></i><i class="fill"></i></div>
+        <div class="who"><span class="lab" id="n0">Red</span>
+          <span class="num"><span class="val" id="h0">0</span><span class="unit" id="u0">health</span></span></div>
+      </div>
+    </div>
+    <div id="timer">
+      <div class="plate"><div class="in">
+        <div id="clock" role="timer" aria-label="Seconds left">0.00</div>
+        <div id="pips" aria-hidden="true"></div>
+      </div></div>
+      <div id="result" role="status" hidden><b></b><span></span></div>
+    </div>
+    <div class="side r" id="side1">
+      <div class="badge" id="badge1"></div>
+      <div class="meter">
+        <div class="bar" id="bar1"><i class="trail"></i><i class="fill"></i></div>
+        <div class="who"><span class="lab" id="n1">Blue</span>
+          <span class="num"><span class="val" id="h1">0</span><span class="unit" id="u1">health</span></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="banner" aria-live="assertive"><div class="band"><div class="txt"></div><div class="sub"></div></div></div>
+  <div id="toasts" role="log" aria-live="polite"></div>
+
+  <aside id="drawer" aria-label="Corner controls">
+    <button id="b-drawer" aria-expanded="false" aria-controls="drawer-body" aria-label="Controls drawer" title="Controls (Tab)">
+      <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M7 1 L2.5 5 L7 9" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <span>Controls</span>
+    </button>
+    <div id="drawer-body" inert>
+      <section id="turn">
+        <div id="who"><span id="who-lead">Editing</span> <b id="who-name">-</b> <span id="who-wait"></span></div>
+        <div class="row" id="turn-main">
+          <button id="b-commit" class="go">Commit turn</button>
+          <button id="b-auto" aria-pressed="false" title="Computers play every turn (A)">Auto</button>
+          <button id="b-undo" title="Take back the last turn (U)">Take back</button>
+          <button id="b-replay">Replay turn</button>
+        </div>
+        <div class="row">
+          <button id="b-ghost" aria-pressed="true" title="Preview of the turn with the joints as set (G)">Ghost</button>
+          <button id="b-holdall">Hold all</button>
+          <button id="b-relaxall">Relax all</button>
+        </div>
+      </section>
+      <section id="joints" aria-label="Joints"></section>
+      <details id="keys-box">
+        <summary>Keys</summary>
+        <table id="keys">
+          <tr><td>Click</td><td>joint: drive 1 / 2</td></tr>
+          <tr><td>Right-click</td><td>joint: hold / relax</td></tr>
+          <tr><td>Z / X</td><td>same, on the joint under the mouse</td></tr>
+          <tr><td>C</td><td>grip on the wing under the mouse</td></tr>
+          <tr><td>Space</td><td>commit turn, or next turn when computers fight</td></tr>
+          <tr><td>A</td><td>auto: computers play every turn</td></tr>
+          <tr><td>G</td><td>ghost on / off</td></tr>
+          <tr><td>U</td><td>take back</td></tr>
+          <tr><td>Tab</td><td>open or close this drawer (Shift+Tab moves the keyboard focus)</td></tr>
+          <tr><td>V</td><td>fight camera / free camera</td></tr>
+          <tr><td>Drag</td><td>free camera: orbit; wheel zooms. Playing a turn brings the fight camera back</td></tr>
+        </table>
+      </details>
+    </div>
+  </aside>
+
+  <footer id="transport">
+    <button id="b-play" aria-label="Play or pause">
+      <svg class="play" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 0 L10 5 L1.5 10 Z"/></svg>
+      <svg class="pause" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 0 H4 V10 H1 Z M6 0 H9 V10 H6 Z"/></svg>
+      <span id="b-play-t">Play</span>
+    </button>
+    <select id="speed" aria-label="Playback speed">
+      <option value="0.25">0.25x</option><option value="0.5">0.5x</option>
+      <option value="1" selected>1x</option><option value="2">2x</option>
+    </select>
+    <button id="b-follow" aria-pressed="true" title="Fight camera on; off is the free camera (V)">Fight cam</button>
+    <div id="tl">
+      <div class="track"></div><div class="have" id="tl-have"></div><div class="played" id="tl-played"></div>
+      <div id="tl-ticks" aria-hidden="true"></div>
+      <input type="range" id="timeline" min="0" max="0" value="0" aria-label="Frame">
+    </div>
+    <span id="fr">0 / 0</span>
+    <div id="dock"></div>
+    <span class="sep"></span>
+    <button id="b-new">New bout</button>
+  </footer>
+</main>
+<div id="tip"></div>
+
+<dialog id="setup" aria-labelledby="d-title">
+  <h2 id="d-title">New bout</h2>
+  <div class="card">
+    <fieldset class="corner c0" id="d-corner0">
+      <div class="badge" id="d-badge0"></div>
+      <span class="side-name">Red corner</span>
+      <input class="f-name" id="d-f0" value="cpu" list="fighter-list" aria-label="Red corner fighter" autocomplete="off" spellcheck="false">
+      <div class="picks">
+        <label><span>Breed</span><select id="d-b0"></select></label>
+        <label><span>Costume</span><select id="d-k0"></select></label>
+        <label><span>Colour</span><input type="color" id="d-c0" value="#e23d2e"></label>
+      </div>
+    </fieldset>
+    <fieldset class="corner c1" id="d-corner1">
+      <div class="badge" id="d-badge1"></div>
+      <span class="side-name">Blue corner</span>
+      <input class="f-name" id="d-f1" value="cpu" list="fighter-list" aria-label="Blue corner fighter" autocomplete="off" spellcheck="false">
+      <div class="picks">
+        <label><span>Breed</span><select id="d-b1"></select></label>
+        <label><span>Costume</span><select id="d-k1"></select></label>
+        <label><span>Colour</span><input type="color" id="d-c1" value="#2f6bea"></label>
+      </div>
+    </fieldset>
+    <div class="vs" aria-hidden="true">VS</div>
+    <datalist id="fighter-list"><option value="cpu"><option value="random"><option value="hold"></datalist>
+  </div>
+  <div class="terms">
+    <label><span>Mode</span><select id="d-mode">
+      <option value="watch">Computer vs computer</option>
+      <option value="cpu">Against the computer</option><option value="hotseat">Two players, one screen</option>
+      <option value="online">Two browsers (host)</option></select></label>
+    <label><span>Computer</span><select id="d-ai">
+      <option value="cpu">Search CPU</option><option value="random">Random</option><option value="hold">Hold still</option></select></label>
+    <label><span>Arena</span><select id="d-arena"></select></label>
+    <label><span>Style</span><select id="d-style"></select></label>
+    <label><span>Rules</span><select id="d-preset"></select></label>
+  </div>
+  <details id="d-rules-box">
+    <summary>Rules in detail</summary>
+    <div id="d-rules"></div>
+  </details>
+  <div class="actions"><button id="d-start" class="go" autofocus>Start bout</button><button id="d-cancel">Cancel</button><span id="d-error" role="alert"></span></div>
+  <p id="d-share"></p>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

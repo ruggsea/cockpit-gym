@@ -1,0 +1,720 @@
+{
+"platform": "Linux-x86_64",
+"engine": "mujoco 4.1.0",
+"fights": {
+"random-0": {
+"turns": [
+"5239c38c0621ef29",
+"8664fa3e9ef4d84f",
+"bfd70ad8b016c99e",
+"882a20d19ad0665d",
+"4b00660f0e11a3b5",
+"2cc76a64918af314",
+"b64e3762971d18d2",
+"d12617f660323188",
+"13c062811a06bfb3",
+"f6e8c1d4939716f7"
+],
+"winner": null,
+"end": "time"
+},
+"random-1": {
+"turns": [
+"19f3de3506d87741",
+"3c0f2c50847e9871",
+"659389197810af40",
+"3a097a5b4ec1f219",
+"32868e6bb2c70186",
+"4907a44c004ee70a",
+"1331c35f597ce524",
+"7543784097c30ab2",
+"cf223747fbbfd772",
+"0ca8818aab9e6ae2"
+],
+"winner": 0,
+"end": "time"
+},
+"random-2": {
+"turns": [
+"d9cf4802b0be59dd",
+"eb55f79a3ea165c6",
+"e97f44dbd5995bee",
+"eddaf3d6625c24f1",
+"9ffdbb82897d746f",
+"dd88e4497ed0bfb6",
+"201aca27dccb477e",
+"c064d9a541fe9769",
+"4bc757f4a08837b9",
+"934c4b0b84388f87"
+],
+"winner": 0,
+"end": "time"
+},
+"random-3": {
+"turns": [
+"c86e1fc20d74591c",
+"c7d27f65f556690e",
+"826884edd1c03258",
+"d3de447d372b34cd",
+"4630b8f3168f4200",
+"284b9a3b46e00d1b",
+"5219d909f643994a",
+"d92d93aba651c99f",
+"aa2facff862bd6be",
+"426583a225c21dea"
+],
+"winner": 0,
+"end": "time"
+},
+"random-4": {
+"turns": [
+"21c5a55e985df9d4",
+"8d6efaff946e156d",
+"73a0cdd798f1a2e7",
+"9835643d6ac0d8e9",
+"9e59a1d9e1f5ef12",
+"d26a453134d7b86e",
+"098919be1cc5c76a",
+"0d2e0b88b2233ecd",
+"f601cbd616f4b72d",
+"4a604e6fb371848d"
+],
+"winner": null,
+"end": "time"
+},
+"random-5": {
+"turns": [
+"44eb4c3632d68d99",
+"a135765c0e23f830",
+"5722d7d71657330f",
+"c719c7236213ee0d",
+"4645ef37e7bd917f",
+"99559fc15bced3c3",
+"a0a38fdfd26bb9ee",
+"bd804a61436c2111",
+"994ab1894413b89f",
+"db9f84a594a26053"
+],
+"winner": 1,
+"end": "time"
+},
+"random-6": {
+"turns": [
+"2e4fdac66fd8bae0",
+"6a054db4fe29613a",
+"fadae3fc83677973",
+"a428995cf39fc277",
+"d756a4a330e66141",
+"32aa23d3b4bf24d1",
+"354a1d1b7a08d4ff",
+"d0584cb61363ebd9",
+"e0c6f6af7d227a2b",
+"7010f11bc34a45d2"
+],
+"winner": 1,
+"end": "time"
+},
+"random-7": {
+"turns": [
+"263956e7d09c3716",
+"745193ed54576d1d",
+"4b45ca068ef71103",
+"c3a02cbedf298ecb",
+"0f433aa669f0051e",
+"5e0b8b23ab41077a",
+"7b76e4e4c8f5f198",
+"a0f64eb1fa4b8ff2",
+"7ee31aa8d399d998",
+"4bc79a1272175952"
+],
+"winner": null,
+"end": "time"
+},
+"random-8": {
+"turns": [
+"d2f0b290637adebc",
+"f0a8ebfa1dd1e2c6",
+"0ad02dc6728b24f1",
+"41ee394cffe9a3e6",
+"da598491ffdf4525",
+"089b09a0bfd244a6",
+"38b1aa3dc6c95cc8",
+"e694c84e5d39743d",
+"a451d556f4c6ce6e",
+"e3220c72f8a60302"
+],
+"winner": null,
+"end": "time"
+},
+"random-9": {
+"turns": [
+"42f24a2cabbd858e",
+"31d348211418d785",
+"450e3eb25547e02b",
+"9b5bc8034aef08f0",
+"47c242ee4d4b98e1",
+"53127aa574c2a861",
+"a867dbb7cf8bb718",
+"cef83a024420779b",
+"2a1874d737f5c32c",
+"89c61ae8fc81d631"
+],
+"winner": null,
+"end": "time"
+},
+"random-10": {
+"turns": [
+"733b5d20d2739cbd",
+"0f952b851867595c",
+"93494d52b3eb53a0",
+"022d110f9e996409",
+"4434d32cb6c930b3",
+"4d8d15f0db0fb47d",
+"978ad35e0ead4011",
+"c9dc987fc8490c84",
+"11c48d1ff357a9cf",
+"a89426293562790e"
+],
+"winner": 0,
+"end": "time"
+},
+"random-11": {
+"turns": [
+"0038d284c4a16486",
+"aa940c7949a7c469",
+"a8635b63396cc29b",
+"9c3d168d98df956f",
+"122030906d05e33b",
+"80b6ffb8d1ed365a",
+"439053503d3c8d78",
+"805023799b5c7485",
+"2f775d0fc82ee1d7",
+"95ffbc990c325fcc"
+],
+"winner": 1,
+"end": "time"
+},
+"random-12": {
+"turns": [
+"4dd1fa1c7abf84e4",
+"254fff25371767d0",
+"72ab74abf7b0414e",
+"2a09faf28b2047f7",
+"70acfc14db0dd2aa",
+"ff61251ea0b42bc4",
+"7cbce5b6502c3e99",
+"6c6074a6aa0cf4e5",
+"bbc88db67a511502",
+"2f30f42a549378fb"
+],
+"winner": 1,
+"end": "time"
+},
+"random-13": {
+"turns": [
+"e3cfd49bd4ccf4d4",
+"c91f981d10e987c0",
+"3e92bd1ea384cabb",
+"048f534538def83d",
+"06a2cfd06cd23d13",
+"c6d056a901a5fbfb",
+"34624b507da96646",
+"f262765aae79c708",
+"cea711ffa994e199",
+"02b42b9bdfac2c94"
+],
+"winner": 1,
+"end": "time"
+},
+"random-14": {
+"turns": [
+"f7af8a93238191a6",
+"9a01aab9ef30fffc",
+"a42962a994a57e61",
+"56b30603af1716b4",
+"6ce8c1446147164d",
+"22325bf9af70cbdf",
+"b9f799e9104dc32b",
+"db69b6dd7cf3ad37",
+"7f7ded686241bef9",
+"b2996123aedc250a"
+],
+"winner": 0,
+"end": "time"
+},
+"random-15": {
+"turns": [
+"457fff9f20272bda",
+"70cb25585e2439ae",
+"6c4c0fec8dc32963",
+"10ec553fbfae0975",
+"3c833eeb20f0a439",
+"340104d0f5f13375",
+"40febfba4da0129b",
+"7c5ff000c0106461",
+"6bc5ff05cb519969",
+"43a89f364cda6f35"
+],
+"winner": 1,
+"end": "time"
+},
+"random-16": {
+"turns": [
+"df2df86e4a5aab5a",
+"e6f8f8f4cea177bd",
+"1721d492fac97532",
+"9f56c0f45b536ee8",
+"9fcf2b83c9783f83",
+"8ec1ccee64f32a97",
+"4b407ed3bd0acf6c",
+"a8f511f6d5b1344e",
+"fd5f4724277be44d",
+"f5c264137799358b"
+],
+"winner": null,
+"end": "time"
+},
+"random-17": {
+"turns": [
+"1283e17446874d59",
+"d21705d4967dc186",
+"b1a2d97928a3e687",
+"974c55047655ee0c",
+"0b6f49fd6ed4032a",
+"7b6bfaf00fe8c3c8",
+"6e222f23dcb50cfe",
+"50550e7481b9a31f",
+"6ce6521640c00cae",
+"727eb9113b5faa21"
+],
+"winner": null,
+"end": "time"
+},
+"random-18": {
+"turns": [
+"8313afa35c697d5d",
+"c567b224d5dffc9f",
+"eaad127e18d57a8d",
+"b0af1b6d2fe1431e",
+"769ecd8c63b593a2",
+"8daa20caf34bea38",
+"266451275a80984c",
+"092e333509f3656b",
+"b4b5c6526a1a245f",
+"e396e3340b6d1379"
+],
+"winner": 1,
+"end": "time"
+},
+"random-19": {
+"turns": [
+"948515d0e8ab2608",
+"88c04b80add51309",
+"2ad377a2e3371116",
+"522a6fbbb8433ea4",
+"5d9820be848d926a",
+"31281baf80e59f87",
+"1c39195bf4128bb4",
+"d98018c3e5feec55",
+"8ad5aafc811f01a2",
+"cca6ab4ec3ab48e7"
+],
+"winner": 0,
+"end": "time"
+},
+"random-20": {
+"turns": [
+"1fa21d4c32534d55",
+"e0f929a5f17baa37",
+"b7d8bbbbea7ca9a1",
+"32a52973ba1b5208",
+"e99f5bd0a3584cdb",
+"40c89a423a6667c5",
+"aad67175a0e3287f",
+"c70bd7ff9ec70cf3",
+"3712c169bdc97d18",
+"06120586c9b9403f"
+],
+"winner": null,
+"end": "time"
+},
+"random-21": {
+"turns": [
+"060cc46435be3236",
+"a4c1275cb157000a",
+"c03ed5454627fce4",
+"683c565c1115fd2e",
+"05ed012caa4f9c3c",
+"84ae6d113e7f38c4",
+"889de1e8c3289673",
+"d54765dc3344e5bc",
+"1a0a16be45a7f312",
+"34ec67993bb7bce8"
+],
+"winner": 0,
+"end": "time"
+},
+"random-22": {
+"turns": [
+"2d5bc92aae4065e1",
+"0581db8462f9399f",
+"b0c8a4c384a273df"
+],
+"winner": 0,
+"end": "knockout"
+},
+"random-23": {
+"turns": [
+"48ed78cc4659fdcb",
+"c6248509e6d5cef1",
+"5168859e368f1d29",
+"d7d4e1e6e1af925b",
+"adeac975f599f071",
+"ef298dde426bf04f",
+"eb99f63d486da6d5",
+"08e0f2f4fb36baa6",
+"4f0780be1e295f7c",
+"15eb68717f5cc924"
+],
+"winner": 0,
+"end": "time"
+},
+"random-24": {
+"turns": [
+"b2174a58e3a23d91",
+"7fcf56f9c6b85375",
+"82dbcc732bd67f16",
+"457ad167ace0d505",
+"3550015d8d25d333",
+"a8081543b54fb968",
+"496abd561cd2a9db",
+"6b61c4911c05f754",
+"91e53aaf2543bd7d",
+"0810fcc3330815b2"
+],
+"winner": null,
+"end": "time"
+},
+"random-25": {
+"turns": [
+"923f3dca12dcbf72",
+"8da35f3e4dd04a5e",
+"096039b310af40e0",
+"4522143cf927b520",
+"174f6de749a9e8ac",
+"07f5d0dfa6de161e",
+"57cd79648e850607",
+"8591e80d1668af27",
+"07dd4a12183a2011",
+"5e6337705af8b482"
+],
+"winner": 1,
+"end": "time"
+},
+"random-26": {
+"turns": [
+"517e83a83d7060e0",
+"91a9bde1d5792e0a",
+"762a50f1cec69acf",
+"7462d3b0301ea15f",
+"70c0e07b1d105124",
+"670097fd27587ed0",
+"31dd3b6a314a2069",
+"922e5a87aee4a896",
+"168edd82e1e6beb8",
+"7f6b63ef0600b48b"
+],
+"winner": 1,
+"end": "time"
+},
+"random-27": {
+"turns": [
+"d1aa8ceb83b35f89",
+"d44d632382c98f20",
+"edfe8f8e5345c30b",
+"ee40990935dfa4c5",
+"4ea704b304173894",
+"8ca5bea8f3545082",
+"e6f01f73ea68fd2e",
+"0be3291bee7d3643",
+"538810ac2dbc9253",
+"3e999116708da5ed"
+],
+"winner": 1,
+"end": "time"
+},
+"random-28": {
+"turns": [
+"0eeba241f2bcdfce",
+"4579c5cbf1fe3b39",
+"93bfc3145aa6ae44",
+"72472e3682b0edfc",
+"cc2276e86ca5e598",
+"552fa3e4dea6e20a",
+"9195881faf62ce77",
+"b8eae7c871bd6c23",
+"2bcc9d1d989084d3",
+"b796ca8289bb638f"
+],
+"winner": 1,
+"end": "time"
+},
+"random-29": {
+"turns": [
+"3f2a27136fcdd619",
+"7a91da5271849a40"
+],
+"winner": 1,
+"end": "knockout"
+},
+"random-30": {
+"turns": [
+"fb822b79c8570e20",
+"89d6d398eb58e5f3",
+"0eb1aeb2238e1a96",
+"21a3060b42f99e6d",
+"0f2b55eec571840f",
+"17b466aefe1ed297",
+"aa473c3c68fae8df",
+"03bfe2418680fbf7",
+"ff265fa6c15834e0",
+"488afe89947105fd"
+],
+"winner": 0,
+"end": "time"
+},
+"random-31": {
+"turns": [
+"8f3b15b067a0e598",
+"1ec899acffc07700",
+"c3c3e48014a6e4d0",
+"3a7c9f0cf4402d3d",
+"74636038a78d7dbf",
+"421eb0bdd337e6d9",
+"b9bfe29681fd1670",
+"f6b5478afa34d04f",
+"f996f7ad5b7f3c76",
+"8c53608201b037bc"
+],
+"winner": null,
+"end": "time"
+},
+"random-32": {
+"turns": [
+"728c163c70262c74",
+"7fc78fc0b78e260c",
+"be59ff58ca057ba7",
+"741dcb55ed56d8d1",
+"8c3cd95c1e840326",
+"be57606532dcac26",
+"5515fcd0eb54ba31",
+"8474f5bfcf6b4f55",
+"a531ef98bc552b7d",
+"2cc9fe1da18eeed7"
+],
+"winner": 0,
+"end": "time"
+},
+"random-33": {
+"turns": [
+"00ca90866cc2f860",
+"70bdb30dec30aa02",
+"28473961e637d06e",
+"6e8a3d7204f707c9",
+"436306731d53379d",
+"5b3454eeafe0fb00",
+"e2db615ce4b1860f",
+"31bfd496ba6735f0",
+"d8d697f4bc9d4d8c",
+"b7f0a2ac37376edb"
+],
+"winner": 0,
+"end": "time"
+},
+"random-34": {
+"turns": [
+"4e49ce93f3f0d7fb",
+"e30a5025e7838967",
+"e801869e07f4b33e",
+"5b8422393b35b595",
+"8496315ef76531ac",
+"1cde8d919e7f393a",
+"5a8ae6103392c999",
+"aef01e0cb5f7cd30",
+"dd8188ae5dc340d2",
+"c111468aadb73fbb"
+],
+"winner": 1,
+"end": "time"
+},
+"ko-0": {
+"turns": [
+"caded1303561b4ae",
+"63ecde0c97a88169",
+"90aebc9a0f98e983"
+],
+"winner": 1,
+"end": "knockout"
+},
+"ko-1": {
+"turns": [
+"0e7b77a8861df954",
+"535484e271ed1e46"
+],
+"winner": 1,
+"end": "knockout"
+},
+"ko-2": {
+"turns": [
+"4bb77d7b44af5bb8",
+"54da227cc4bd2218",
+"ecde919aff99eec7"
+],
+"winner": 0,
+"end": "knockout"
+},
+"ko-3": {
+"turns": [
+"62388859c621f3e7",
+"49a42c2eca56ce47",
+"93262465a510331a",
+"8df5db0012cfe249",
+"643fdf060d7f30b4",
+"f44975bac18af60d",
+"4966c9b24a428994",
+"9d734017b12f27b7",
+"083ed9267a23efca",
+"f180fe66420a5c2d"
+],
+"winner": 0,
+"end": "time"
+},
+"ko-4": {
+"turns": [
+"9568650738c8491d",
+"76fbdeeef3dcca32"
+],
+"winner": 0,
+"end": "knockout"
+},
+"ko-5": {
+"turns": [
+"e9e6ab033b57a9a4",
+"c995a25c8655f0bc",
+"315cd7583fe02b7f",
+"3bf51109d6bd5ab6",
+"4fc6b8f6762f13f0"
+],
+"winner": 1,
+"end": "knockout"
+},
+"ko-6": {
+"turns": [
+"a7f26316659e1d45",
+"3beb8ff8f826ca9d",
+"f1f70c616b7b2dba",
+"766c41c986bc24e7",
+"41058e424f7ffea9",
+"fdfb385779c02280",
+"01623195fad4c531"
+],
+"winner": 1,
+"end": "knockout"
+},
+"ko-7": {
+"turns": [
+"82a31aa549a2df12",
+"0d8e63454fb67b60",
+"141b7403f730665f",
+"a8db5b105beac651",
+"04f57fdac09da379",
+"ed523f84df2f3196",
+"b25f26fa0b0cfa97",
+"7f9c20f48b2fd181"
+],
+"winner": 1,
+"end": "knockout"
+},
+"ko-8": {
+"turns": [
+"bda45555e061cf01",
+"8dff8e9ad0597e57",
+"498920d637db4782",
+"d735e483d40de897",
+"d25f0b82001166b9",
+"f4a14d154e98ac8c",
+"8b658176b8e59913",
+"aba5cd074b3f3f66",
+"3fa171eb5005080e"
+],
+"winner": 0,
+"end": "knockout"
+},
+"ko-9": {
+"turns": [
+"12b7ea07ca5b2f4d",
+"61b751a48d7f4559",
+"8d54185a59cb7b7b",
+"40255bc3df58cd02",
+"329ee41ea5206fde",
+"35e6f01d4aa56b8c"
+],
+"winner": 1,
+"end": "knockout"
+},
+"ko-10": {
+"turns": [
+"eb6c2590f984e07f",
+"8b41389b18794848",
+"22d24a0de06545b9",
+"d250824081e6d5e7",
+"d2ef31a4c34a6e70",
+"64c4692f1cd80039",
+"a48c3d2218476144",
+"b8da8be08e00343d",
+"352d3d24f80818fc",
+"f366f564bae6fd43"
+],
+"winner": 0,
+"end": "knockout"
+},
+"ko-11": {
+"turns": [
+"238ab10adbafbc5b"
+],
+"winner": 0,
+"end": "knockout"
+},
+"ko-12": {
+"turns": [
+"5fa23309afbe4125",
+"a1e8d8ea151f5d73",
+"5c7174abf2214b6b",
+"e8dfe30d540aaac5",
+"3af752d6ecb3d353"
+],
+"winner": 1,
+"end": "knockout"
+},
+"ko-13": {
+"turns": [
+"233600e04d85b3a5"
+],
+"winner": 0,
+"end": "knockout"
+},
+"ko-14": {
+"turns": [
+"363cbf3d19830238",
+"8681819faf20098d",
+"d7033b9a8266d8c3",
+"db59c74aaed0a2d7",
+"c7cd33b551e523e4",
+"6f663a74846382b1",
+"296171121c87c46b"
+],
+"winner": 0,
+"end": "knockout"
+}
+}
+}

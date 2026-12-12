@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+.venv/
+*venv*/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# never in git: weights, checkpoints, videos, audio, run output
+/models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+ckpt*/
+checkpoint-*/
+merged*/
+*.mp4
+*.wav
+*.log
+# folders the commands of the documents write
+# (a leading / matters: `fighters/` alone would also ignore cockpit/fighters/)
+/teacher/
+/datasets/
+/runs/
+/fighters/
+/weighin_out/

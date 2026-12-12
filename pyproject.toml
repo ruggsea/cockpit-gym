@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cockpit"
+version = "1.0.0.dev0"
+description = "Small text models fight each other as ragdoll chickens"
+requires-python = ">=3.10"
+# mujoco is pinned: the same moves give the same fight only within one engine version. A fight record names
+# its engine version and the referee refuses to compare across versions. The pin changes only together with
+# cockpit/game/data/ladder_physics.json, the stored fights of the ladder.
+dependencies = ["numpy", "scipy", "pyyaml", "mujoco==4.1.0", "pillow", "imageio-ffmpeg"]
+
+[project.optional-dependencies]
+model = ["torch", "transformers>=4.45", "safetensors", "huggingface_hub"]
+train = ["peft", "accelerate"]
+dev = ["pytest", "pytest-cov", "ruff"]
+
+[project.scripts]
+cockpit = "cockpit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cockpit*"]
+
+[tool.setuptools.package-data]
+cockpit = ["game/web/*", "game/web/**/*", "game/data/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["model: downloads a small model from the Hugging Face Hub"]
+addopts = "-m 'not model'"
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E701", "E702", "E731", "E741"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
